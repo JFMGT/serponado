@@ -1,10 +1,14 @@
 # Serponado
 
-Dieses Repository dokumentiert das Phänomen des **Serponados** – eines plötzlichen, sturmartigen Google-Ranking-Einbruchs, ausgelöst durch das gleichzeitige Zusammentreffen mehrerer algorithmischer Signale.
+Dieses Repository begleitet den SEO-Contest 2026 rund um das Kunstwort **Serponado**.
 
-Die Ursprungsseite mit Live-Radar und aktuellen Analysen: [rahmengeben.de/serponado](https://rahmengeben.de/serponado/)
+Im Rahmen des Experiments definiert rahmengeben.de den Begriff als „SERP-Tornado“: eine Phase, in der Rankings stark schwanken, Domains kurzfristig in die Top 10 springen und kurz darauf wieder verschwinden.
 
-## Inhalt
+Die laufende Auswertung mit Live-Radar, Rankingverlauf und Domain-Suche findest du hier:
+
+➡️ [Serponado Live-Radar von rahmengeben.de](https://rahmengeben.de/serponado/)
+
+## Inhalte
 
 - [Was ist ein Serponado?](was-ist-ein-serponado.md)
 - [Die Anatomie eines Serponados](serponado-anatomie.md)

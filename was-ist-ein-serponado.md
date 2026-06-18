@@ -1,17 +1,16 @@
-## Definition: Was ist ein Serponado?
+> **Hinweis:** Serponado ist ein Kunstwort aus dem SEO-Contest 2026. Die folgende Definition ist die Interpretation von rahmengeben.de im Rahmen dieses Experiments.
 
-Ein Serponado ist ein plötzlicher, unkontrollierter Einbruch in den Google-Suchrankings – ausgelöst durch das gleichzeitige Zusammentreffen mehrerer algorithmischer Kräfte. Der Begriff kombiniert **SERP** (Search Engine Results Page) und **Tornado** und beschreibt damit präzise das Phänomen: Rankings werden wie von einem Sturm erfasst und durcheinandergewirbelt.
+## Was ist ein Serponado?
 
-Anders als ein klassisches Google Core Update trifft ein Serponado ohne Vorwarnung. Webseiten verlieren innerhalb von Stunden signifikante Positionen – oft ohne erkennbaren eigenen Fehler.
+Im Rahmen des SEO-Contests 2026 definiert rahmengeben.de den Begriff **Serponado** als „SERP-Tornado“: eine Phase plötzlicher, unkontrollierter Rankings-Schwankungen, ausgelöst durch das gleichzeitige Zusammentreffen mehrerer algorithmischer Kräfte.
 
-Das Konzept wurde von [rahmengeben.de](https://rahmengeben.de/serponado/) geprägt, wo sich auch ein Live-Radar mit aktuellen Serponado-Aktivitäten findet.
+Der Begriff kombiniert **SERP** (Search Engine Results Page) und **Tornado** – Domains springen kurzfristig in die Top 10 und verschwinden kurz darauf wieder, ohne erkennbaren inhaltlichen Grund.
 
 ### Typische Merkmale
 
 - Plötzlicher Rankingverlust ohne eigenes Zutun
 - Mehrere Signalquellen wirken gleichzeitig
 - Betrifft oft ganze Branchen oder Themenfelder
-- Schwer von einem manuellen Penalty zu unterscheiden
 - Normalisiert sich häufig nach einigen Tagen teilweise wieder
 
-**Weiterführend:** [Serponado – Definition, Live-Radar und Handlungsempfehlungen](https://rahmengeben.de/serponado/)
+Aktuelle Contest-Daten: [Serponado Live-Radar von rahmengeben.de](https://rahmengeben.de/serponado/)
