@@ -1,18 +1,15 @@
-## Serponado vs. Klassisches Google Update: Der Vergleich
+> **Hinweis:** Serponado ist ein Kunstwort aus dem SEO-Contest 2026. Der folgende Vergleich basiert auf der Interpretation von rahmengeben.de im Rahmen dieses Experiments.
 
-Viele SEOs verwechseln einen Serponado zunächst mit einem klassischen Google Core Update. Die Unterschiede sind jedoch erheblich.
+## Serponado vs. Klassisches Google Update
 
-| Merkmal | Klassisches Update | Serponado |
+Im Contest-Modell von rahmengeben.de unterscheidet sich ein Serponado deutlich von einem klassischen Core Update:
+
+| Merkmal | Klassisches Update | Serponado (Contest-Definition) |
 |---|---|---|
-| Ankündigung | Meist vorab von Google kommuniziert | Keine Vorwarnung |
+| Ankündigung | Meist vorab kommuniziert | Keine Vorwarnung |
 | Rollout-Dauer | 1–2 Wochen | Stunden bis wenige Tage |
 | Auslöser | Algorithmische Überarbeitung | Mehrere gleichzeitige Signale |
-| Betroffene | Breite Masse an Webseiten | Oft spezifische Branchen |
-| Erholung | Meist erst beim nächsten Update | Teilweise spontane Erholung möglich |
 | Vorhersagbarkeit | Mittel | Sehr gering |
+| Erholung | Meist erst beim nächsten Update | Teilweise spontane Erholung möglich |
 
-### Warum der Unterschied wichtig ist
-
-Wer einen Serponado mit den Methoden bekämpft, die bei klassischen Updates helfen (Content-Überarbeitung, technische SEO), verschwendet Zeit und Ressourcen. Ein Serponado erfordert eine andere Reaktion: beobachten, nicht übersturzt handeln.
-
-Den direkten Vergleich mit konkreten Beispielen und aktuellem Live-Tracking gibt es auf [rahmengeben.de/serponado](https://rahmengeben.de/serponado/).
+Aktuelle Contest-Daten und Live-Vergleich: [Serponado Live-Radar von rahmengeben.de](https://rahmengeben.de/serponado/)
